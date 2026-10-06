@@ -1,0 +1,203 @@
+[
+  {
+    "external_api_id": "GOI-SCH-001",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "category": "Agriculture",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "description": "Income support scheme of Rs. 6,000 per year in three equal installments to all landholding farmer families across the country to supplement financial needs for procuring various agricultural inputs.",
+    "benefits": "Direct income support of INR 6,000 per year transferred directly to bank account in 3 equal installments of INR 2,000 every four months.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Ownership Document (7/12 extract / Khatauni)",
+      "Active Bank Account with Aadhaar seeding",
+      "Citizenship Proof"
+    ],
+    "source_url": "https://pmkisan.gov.in/",
+    "raw_eligibility_text": "Farmer families possessing cultivable landholding in their names with age 18 to 75 and income under 300000",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 75,
+      "target_occupations": ["farmer"],
+      "max_income": 300000,
+      "min_land_acres": 0.1,
+      "max_land_acres": 25.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-002",
+    "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "category": "Housing",
+    "department": "Ministry of Rural Development",
+    "description": "Aims to provide a pucca house with basic amenities to all houseless households and those households living in kutcha and dilapidated houses in rural areas.",
+    "benefits": "Financial assistance of INR 1,20,000 in plain areas and INR 1,30,000 in hilly/difficult areas for house construction, plus 90-95 days of unskilled labor wage support under MGNREGA.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "SECC Family Registration Number / BPL Card",
+      "Land Possession Certificate",
+      "Affidavit of not owning a pucca house"
+    ],
+    "source_url": "https://pmayg.nic.in/",
+    "raw_eligibility_text": "Houseless or living in kutcha house, annual household income below 200000 for rural laborers, artisans, or small farmers",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 90,
+      "target_occupations": ["farmer", "artisan", "laborer", "unemployed", "small_business"],
+      "max_income": 200000,
+      "min_land_acres": 0.0,
+      "max_land_acres": 5.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-003",
+    "name": "Ayushman Bharat - PM Jan Arogya Yojana (PM-JAY)",
+    "category": "Healthcare",
+    "department": "National Health Authority, Ministry of Health and Family Welfare",
+    "description": "World's largest health assurance scheme providing a health cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization to over 12 crore poor and vulnerable families.",
+    "benefits": "Cashless and paperless access to healthcare services up to INR 5,00,000 per family per year across empaneled public and private hospitals across India.",
+    "required_documents": [
+      "Aadhaar Card or Ration Card",
+      "Income Certificate",
+      "Family ID Card"
+    ],
+    "source_url": "https://pmjay.gov.in/",
+    "raw_eligibility_text": "Deprived rural families identified under SECC 2011 with annual income below 250000",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 100,
+      "target_occupations": ["farmer", "artisan", "laborer", "small_business", "unemployed"],
+      "max_income": 250000,
+      "min_land_acres": 0.0,
+      "max_land_acres": 10.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-004",
+    "name": "PM Vishwakarma Scheme",
+    "category": "Artisans & Skill",
+    "department": "Ministry of Micro, Small and Medium Enterprises",
+    "description": "Holistic support scheme for traditional artisans and craftspeople engaged in 18 trades, providing skill training, toolkit incentives, and collateral-free credit support.",
+    "benefits": "Skill upgrading with INR 500/day stipend, modern toolkit incentive of INR 15,000, and collateral-free enterprise development loans up to INR 3,00,000 at concessional 5% interest rate.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Active Bank Passbook",
+      "Artisan Certificate or Trade Proof",
+      "Mobile number linked with Aadhaar"
+    ],
+    "source_url": "https://pmvishwakarma.gov.in/",
+    "raw_eligibility_text": "Traditional artisans and craftspeople aged 18+ with income below 350000",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 70,
+      "target_occupations": ["artisan", "laborer", "small_business"],
+      "max_income": 350000,
+      "min_land_acres": 0.0,
+      "max_land_acres": 5.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-005",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "Agriculture",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "description": "Comprehensive crop insurance scheme protecting farmers against non-preventable natural risks like drought, flood, pests, and unseasonal rains from pre-sowing to post-harvest.",
+    "benefits": "Low premium rate (2% for Kharif, 1.5% for Rabi, 5% for commercial/horticultural crops) with government subsidizing remainder; full sum insured coverage for localized natural calamities.",
+    "required_documents": [
+      "Land Possession Document / RoR / 7/12",
+      "Sowing Certificate issued by Patwari / Village Officer",
+      "Aadhaar Card",
+      "Bank Account Details"
+    ],
+    "source_url": "https://pmfby.gov.in/",
+    "raw_eligibility_text": "All farmers including sharecroppers and tenant farmers growing notified crops in notified areas",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 80,
+      "target_occupations": ["farmer"],
+      "max_income": 500000,
+      "min_land_acres": 0.2,
+      "max_land_acres": 50.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-006",
+    "name": "Kisan Credit Card (KCC) Scheme",
+    "category": "Financial Services",
+    "department": "Department of Financial Services, Ministry of Finance",
+    "description": "Provides adequate and timely credit support from the banking system under single window for agricultural cultivation, post-harvest expenses, and allied activities.",
+    "benefits": "Flexible revolving credit facility up to INR 3,00,000 at effective 4% interest rate with timely repayment subvention; collateral-free limit up to INR 1.60 Lakhs.",
+    "required_documents": [
+      "Land Record Certificate (Khatauni / Patta)",
+      "Identity and Address Proof (Aadhaar / Voter ID)",
+      "Passport size photographs",
+      "No Dues Certificate from adjacent bank branches"
+    ],
+    "source_url": "https://myscheme.gov.in/schemes/kcc",
+    "raw_eligibility_text": "All farmers, individual/joint borrowers, tenant farmers, and oral lessees with farming occupation",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 75,
+      "target_occupations": ["farmer"],
+      "max_income": 600000,
+      "min_land_acres": 0.1,
+      "max_land_acres": 50.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-007",
+    "name": "Mahatma Gandhi NREGA",
+    "category": "Social Welfare & Employment",
+    "department": "Ministry of Rural Development",
+    "description": "Guarantees at least 100 days of wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work.",
+    "benefits": "Statutory guarantee of 100 days wage employment per household, direct bank wage payment, unemployment allowance if work not provided within 15 days of demand.",
+    "required_documents": [
+      "Application Form for Job Card",
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank/Post Office Account Passbook"
+    ],
+    "source_url": "https://nrega.nic.in/",
+    "raw_eligibility_text": "Adult members of rural households willing to do manual unskilled work with income below 180000",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 75,
+      "target_occupations": ["laborer", "unemployed", "farmer", "artisan"],
+      "max_income": 180000,
+      "min_land_acres": 0.0,
+      "max_land_acres": 2.0,
+      "gender": "all"
+    }
+  },
+  {
+    "external_api_id": "GOI-SCH-008",
+    "name": "PM Krishi Sinchayee Yojana (PMKSY - Per Drop More Crop)",
+    "category": "Agriculture",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "description": "Promotes micro-irrigation technologies (drip and sprinkler systems) to enhance water use efficiency in agriculture, increase crop productivity, and reduce input costs.",
+    "benefits": "Financial subsidy up to 55% for small & marginal farmers and up to 45% for other farmers on installation cost of drip and sprinkler irrigation units.",
+    "required_documents": [
+      "Land Record Certificate (7/12, 8A, or equivalent)",
+      "Electricity Bill of Agricultural Water Connection",
+      "Aadhaar Card",
+      "Bank Passbook copy",
+      "Soil / Water Testing Report (if applicable)"
+    ],
+    "source_url": "https://pmksy.gov.in/",
+    "raw_eligibility_text": "Farmers owning agricultural land with available water source and land area between 0.5 and 12.5 acres",
+    "eligibility_json": {
+      "min_age": 18,
+      "max_age": 80,
+      "target_occupations": ["farmer"],
+      "max_income": 450000,
+      "min_land_acres": 0.5,
+      "max_land_acres": 12.5,
+      "gender": "all"
+    }
+  }
+]
